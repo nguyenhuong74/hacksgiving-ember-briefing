@@ -1,0 +1,5 @@
+# stdlib + curl. brief.py uses Python's stdlib (sqlite3, http.server,
+# datetime, subprocess) plus the `curl` binary for HTTP fetches — curl
+# ships preinstalled on Sprites, and Python's urllib hit IncompleteRead
+# on make.fun's large chunked list pages in testing while curl downloaded
+# the same pages cleanly. Nothing else to install.
